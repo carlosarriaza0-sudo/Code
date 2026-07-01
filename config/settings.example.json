@@ -1,0 +1,38 @@
+{
+  "strategy": "strategies/_template.py",
+  "symbols": ["AAPL", "MSFT", "BTC-USD"],
+  "timeframe": "5m",
+  "poll_seconds": 60,
+  "dollars_per_point": 1.0,
+
+  "risk": {
+    "account_size": 25000,
+    "risk_per_trade_pct": 1.0,
+    "max_trades_per_day": 5,
+    "daily_loss_cap": 500,
+    "min_rr": 1.5,
+    "cooldown_minutes_after_loss": 10
+  },
+
+  "alerts": {
+    "telegram": { "enabled": false, "bot_token": "", "chat_id": "" }
+  },
+
+  "execution": {
+    "mode": "alert",
+    "broker": "",
+    "_comment": "mode = alert (notify only, DEFAULT) | paper (simulated fills) | live (REAL orders). broker = 'alpaca' (stocks/crypto) or 'ninjatrader' (futures) or a path to your adapter.",
+    "orders_dir": "orders",
+    "tick_size": 0.25,
+    "max_bar_age_min": 0,
+    "keys": { "api_key": "", "api_secret": "", "base_url": "" }
+  },
+
+  "watchdog": {
+    "_comment": "session_et empty = run 24/7 (crypto). For stock/futures RTH try '09:25-16:15' and days '0-4' (Mon-Fri).",
+    "session_et": "",
+    "days": "0-6"
+  },
+
+  "data_dir": "data"
+}

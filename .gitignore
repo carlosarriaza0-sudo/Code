@@ -1,0 +1,13 @@
+# Your personal config + data never get committed
+config/settings.json
+data/
+
+# Release packages (built by build_release.py)
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

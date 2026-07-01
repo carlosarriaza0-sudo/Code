@@ -1,0 +1,66 @@
+TraderForge End User License Agreement (EULA)
+Version 1.0 — Copyright (c) 2026 TraderForge. All rights reserved.
+
+IMPORTANT — READ CAREFULLY. By downloading, installing, copying, or using TraderForge
+(the "Software"), you ("Licensee") agree to be bound by this Agreement. If you do not
+agree, do not use the Software.
+
+1. GRANT OF LICENSE
+   The Licensor grants you a non-exclusive, non-transferable, revocable license to
+   install and use the Software for your own personal or internal business trading
+   research, on devices you own or control. One purchase = one individual user.
+
+2. RESTRICTIONS — NO RESALE
+   You MAY NOT, in whole or in part:
+   (a) resell, sublicense, rent, lease, lend, or otherwise commercially distribute the
+       Software or any derivative of it;
+   (b) repackage, rebrand, or redistribute the Software as your own product or as part
+       of another product or service offered to third parties;
+   (c) share, publish, or post your purchased copy so others can obtain it without
+       purchasing their own license;
+   (d) remove or alter any copyright, license, or proprietary notices.
+   You MAY modify the Software for your own use (including writing your own strategy
+   files) provided the modified copy is not distributed to others.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The Licensor retains all right, title, and
+   interest in and to the Software, including all intellectual property rights. Trading
+   strategies you create for your own use belong to you.
+
+4. THIRD-PARTY COMPONENTS
+   The Software uses open-source libraries (e.g. yfinance, pandas, numpy) under their
+   own licenses. Market data accessed through the Software is subject to the terms of
+   the data provider; you are responsible for complying with those terms.
+
+5. NO FINANCIAL ADVICE; ASSUMPTION OF RISK
+   The Software is a research, alerting, and optional automation tool. It does not provide
+   financial, investment, tax, or legal advice. Its automated-execution feature is optional
+   and, if enabled by you, places orders only through your own broker account using your own
+   API keys, at your sole risk. Trading involves substantial risk of loss. You are solely
+   responsible for your own trading decisions and outcomes. See the DISCLAIMER in the
+   customer legal pack.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR
+   ANY TRADING LOSSES OR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
+   DAMAGES, OR LOST PROFITS, ARISING FROM OR RELATED TO YOUR USE OF THE SOFTWARE. THE
+   LICENSOR'S TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE
+   SOFTWARE.
+
+8. TERMINATION
+   This license terminates automatically if you breach any term. On termination you must
+   stop using and delete all copies of the Software.
+
+9. GOVERNING LAW
+   This Agreement is governed by the laws of the State of California, USA, without regard
+   to its conflict-of-laws rules.
+
+Licensor: TraderForge.
+Support & contact: please use the support or contact channel of the platform where you
+purchased TraderForge (e.g. your order/receipt page). A dedicated support address may be
+provided on the product's sales page.
